@@ -41,8 +41,6 @@ Supplier links are third-party stores, not confirmed GODSON INC. partners. Check
 Appliance catalogue categories: televisions, air conditioners, cookers and refrigerators. Each category has a WhatsApp enquiry link; no stock or pricing is claimed.
 
 
-## Featured product guide
-Example listings: Hisense 43A4S Smart TV, Hisense 1.5HP Copper-TG air conditioner, Maxi 50504B 4-burner gas cooker, and LG GN-Y331SLBB/SLSR 199L refrigerator. Prices are third-party supplier guide prices observed 12 December 2026, not GODSON INC. stock or selling prices. Confirm stock, final price, warranty, seller and delivery before purchase.
 
 
 ## GODSON INC. displayed appliance prices
